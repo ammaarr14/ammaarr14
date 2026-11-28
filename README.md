@@ -107,20 +107,16 @@ Currently focused on developing practical skills in **DevOps and Cloud Engineeri
 
 ---
 
-## `$ currently-learning`
+## Current Learning Progress
 
-```bash
-$ cat learning-goals.txt
-
-[+] Linux Administration
-[+] Git & GitHub Workflows
-[+] Docker & Containerization
-[+] Networking Fundamentals
-[~] AWS Cloud Technical Essentials
-[ ] CI/CD Pipelines
-[ ] Infrastructure as Code
-[ ] Cloud Deployment & Automation
-```
+- [x] Linux Administration
+- [x] Git & GitHub Workflows
+- [x] Docker & Containerization
+- [x] Networking Fundamentals
+- [ ] AWS Cloud Technical Essentials *(In Progress)*
+- [ ] CI/CD Pipelines
+- [ ] Infrastructure as Code
+- [ ] Cloud Deployment & Automation
 
 ---
 
