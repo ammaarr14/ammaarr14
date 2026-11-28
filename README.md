@@ -107,7 +107,7 @@ Currently focused on developing practical skills in **DevOps and Cloud Engineeri
 
 ---
 
-## Current Learning Progress
+##  `$ current-learning-progress`
 
 - [x] Linux Administration
 - [x] Git & GitHub Workflows
