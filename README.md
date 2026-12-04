@@ -101,9 +101,9 @@ Currently focused on developing practical skills in **DevOps and Cloud Engineeri
 
 ## `$ contribution-activity`
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ammaarr14&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</p>
+<p align="center">   <a href="https://github.com/ammaarr14">     <img src="https://ghchart.rshah.org/ammaarr14" alt="Ammaar's GitHub Contribution Graph" width="100%" />   </a> </p>
+
+<p align="center">   <i>Every contribution tells a story.</i> </p>
 
 ---
 
