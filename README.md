@@ -113,8 +113,8 @@ Currently focused on developing practical skills in **DevOps and Cloud Engineeri
 - [x] Git & GitHub Workflows
 - [x] Docker & Containerization
 - [x] Networking Fundamentals
-- [ ] AWS Cloud Technical Essentials *(In Progress)*
-- [ ] CI/CD Pipelines
+- [x] AWS Cloud Technical Essentials
+- [ ] CI/CD Pipelines *
 - [ ] Infrastructure as Code
 - [ ] Cloud Deployment & Automation
 
